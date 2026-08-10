@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://virtualasad.github.io/cd-guides/sitemap.xml
